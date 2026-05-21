@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Google Tasks",
+  "version": "1.0.0",
+  "description": "Google Tasks in a side panel",
+  "permissions": ["identity", "storage", "sidePanel"],
+  "oauth2": {
+    "client_id": "978058270557-qd8cvihv41p4rbvqk31qbfufab6jdaai.apps.googleusercontent.com",
+    "scopes": ["https://www.googleapis.com/auth/tasks"]
+  },
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
+  },
+  "action": {
+    "default_title": "Google Tasks"
+  },
+  "background": {
+    "service_worker": "src/background/index.ts",
+    "type": "module"
+  }
+}
